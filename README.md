@@ -1,59 +1,46 @@
 # Customer Revenue Analysis Project
 
 ## Project Overview
-This project focuses on analyzing customer-level revenue to understand how different
-customers contribute to overall business performance. The objective is to identify
-high-value customers, observe revenue trends, and derive insights that support
-data-driven decision-making.
+This project focuses on analyzing customer revenue to understand how individual customers
+contribute to overall business performance. The analysis helps identify high-value
+customers, track revenue trends, and support data-driven business decisions.
 
-The project follows an end-to-end data analytics workflow, starting from raw data
-stored in a database and ending with an interactive dashboard.
-
----
-
-## Data Source
-The dataset used in this project is stored in a SQLite database. It includes customer
-information, transaction details, revenue values, and date-related fields required
-for revenue analysis.
-
----
-
-## Project Approach
-
-### 1. Data Extraction using SQL
-SQLite was used to query the database and extract relevant data. SQL queries were written
-to calculate customer-wise revenue, aggregate sales metrics, and group data by time
-periods and categories.
-
-### 2. Data Analysis using Python
-Python was used for data cleaning and exploratory data analysis (EDA). Using pandas and
-NumPy, the data was prepared for analysis, trends were explored, and key revenue patterns
-were identified.
-
-### 3. Data Visualization using Power BI
-Power BI was used to build an interactive dashboard that presents key performance
-indicators (KPIs), customer revenue distribution, and time-based revenue trends.
-Filters and slicers were added to allow easy exploration of the data.
+The project follows an end-to-end analytics workflow, starting from querying data stored
+in a SQLite database and ending with clear, visual insights.
 
 ---
 
 ## Tools and Technologies
-- SQLite for database management and SQL querying
-- Python (pandas, NumPy) for data analysis
-- Power BI for interactive dashboards and visualizations
-- Jupyter Notebook for executing Python code
+- SQLite for storing data and writing SQL queries
+- Python (pandas, NumPy) for data cleaning and analysis
+- Power BI for creating dashboards and visual reports
+- Jupyter Notebook for running Python code
 
 ---
 
-## Key Insights
-- Identified top revenue-generating customers
-- Analyzed revenue trends over time
-- Observed patterns in customer purchasing behavior
-- Highlighted customer segments contributing most to overall revenue
+## What Was Done in This Project
+- Used SQL (SQLite) to extract and aggregate customer-level revenue data
+- Cleaned and analyzed the data using Python to understand revenue patterns
+- Built Power BI dashboards to present KPIs and revenue trends in a clear format
+
+---
+
+## Key Learning Outcomes
+- Developed a strong understanding of using SQL to analyze customer revenue data
+  and generate meaningful business metrics.
+- Learned how to combine SQL, Python, and Power BI to turn raw data into clear,
+  actionable insights through dashboards.
 
 ---
 
 ## How to Explore the Project
-- Review the SQL queries to understand how data was extracted
-- Run the Python notebook to follow the analysis process
-- Open the Power BI file to interact with the dashboard and explore insights
+- Review the SQL queries to see how the data was extracted from the database
+- Open the Python notebook to follow the analysis and data preparation steps
+- Refer to the dashboard screenshots to understand the final visual insights
+
+---
+
+## Note
+Note: Power BI dashboard file is not included due to file size limits.  
+Dashboard screenshots are provided for reference.
+
